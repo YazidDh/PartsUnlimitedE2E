@@ -1,6 +1,6 @@
 ﻿using System;
 using System.ComponentModel.DataAnnotations;
-// comment to commit
+// my second change
 namespace PartsUnlimited.Models
 {
     public class CartItem : ILineItem
